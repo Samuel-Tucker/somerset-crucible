@@ -1,0 +1,682 @@
+{
+  "status": "OFFLINE_PROTOTYPES_VERIFIED",
+  "hardware_run": false,
+  "measured_throughput": null,
+  "stock_v2_full_state_equivalence": false,
+  "configuration": {
+    "tiles": 2432,
+    "workers_per_tile": 6,
+    "ipus": 2,
+    "organisms": 14592,
+    "H": 32,
+    "k": 8,
+    "seed": 20261206,
+    "words_per_worker": 109
+  },
+  "directed": {
+    "isa_codon_vectors": 262144,
+    "lone_worker_starves": true,
+    "H31_masks_oldest": true,
+    "H32_changes_exact_hit": true,
+    "stable_meme_rejected": true,
+    "charged_and_reverted": true,
+    "matched_promotion_and_stale_rejection": true,
+    "vacant_slot_stays_dead": true
+  },
+  "kernels": {
+    "K1": {
+      "compile_exit": 0,
+      "popc_exit": 0,
+      "parity_exit": 0,
+      "M": 1,
+      "sha256": {
+        "kernel.gp": "d88d6fb3e10d087e33fb208ee185fbb78a2433bc5d76178258c6da87bb0b2ebe",
+        "kernel.popexe": "32f7db8b1b782c9278c14f4b9364f13b271815aabbbedd0c87d85e6f859b35bf",
+        "pva/archive.a": "7f38d45f5d5b17ec096ff25614b3bba5ceffc9aea385d2affc6663b3e08bba8a",
+        "kernel.s": "3f8c1260253e5481a464fcf7b1c4d1f316139d4b65d75d25f6b6345b02c30978",
+        "functional_gp": "426d65e29125d8e1d7673b435e4cf15c1539d6d7626d3d8c4b00122714febcb1",
+        "profile_pop": "0c7dd2d6afb84122fecb8df278efee5656b34fc1705639809d4c06f522981d75"
+      },
+      "memory": {
+        "max_total_bytes_including_gaps": 35392,
+        "overflow_bytes": 0,
+        "tiles": 2432,
+        "peak_tile_breakdown": {
+          "tile": 1,
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1720,
+          "vertex_code": 4268,
+          "shared_code": 0,
+          "control_code": 624,
+          "internal_exchange_code": 68,
+          "global_exchange_code": 84,
+          "host_exchange_code": 580,
+          "variable": 3132,
+          "vertex_instance": 32,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 0
+        },
+        "category_maxima": {
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1720,
+          "vertex_code": 4980,
+          "shared_code": 0,
+          "control_code": 704,
+          "internal_exchange_code": 76,
+          "global_exchange_code": 92,
+          "host_exchange_code": 976,
+          "variable": 3140,
+          "vertex_instance": 44,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 4
+        },
+        "category_note": "PVA category totals include overlap; reported fields are not an additive decomposition of the including-gaps peak. See tiles.csv for every tile."
+      },
+      "static_exchange": [
+        {
+          "id": "10",
+          "type": "global",
+          "name": "switchControlBroadcast2/GlobalPre/GlobalExchange",
+          "peak_estimated_cycles": "0",
+          "sent_bytes_sum": "4",
+          "received_bytes_sum": "4",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "12",
+          "type": "internal",
+          "name": "copy4_switchControlBroadcast2/ExchangePre",
+          "peak_estimated_cycles": "120",
+          "sent_bytes_sum": "8",
+          "received_bytes_sum": "9724",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "19",
+          "type": "internal",
+          "name": "copy3_host-exchange-local-copy-3/ExchangePre",
+          "peak_estimated_cycles": "757",
+          "sent_bytes_sum": "5566848",
+          "received_bytes_sum": "5566848",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        }
+      ],
+      "DIV_SYMS": 0,
+      "tile_elfs": 2432,
+      "unexpected_opcodes_or_helper_symbols": 0,
+      "cpu_model_parity": {
+        "epochs": 20,
+        "words_compared": 31810560,
+        "state_diffs": 0,
+        "sum_abs_energy_drift": 0,
+        "fnv1a64_le": "0xa9e37e3c72d77fdc",
+        "transfers": 0,
+        "skips": 0,
+        "adoptions": 0,
+        "deaths": 827,
+        "promotions": 0,
+        "reverts": 0,
+        "births": 826,
+        "surviving": 14591,
+        "hits": 220225,
+        "lures": 168620,
+        "surprises": 291117
+      },
+      "derived": {
+        "label": "Derived",
+        "unit": "one live paired worker stage, 32 interpreted codons",
+        "assembly_source": "popc -O3 -target ipu1 -S",
+        "bank_instruction_lines_16_codons": 1168,
+        "active_tick_instruction_lines_by_function": {
+          "_ZN2s510solverTickILb0EEEvPj": 2600
+        },
+        "critical_ipu_active_worker_issue_lines": 2600,
+        "chip_clock_assumption_hz": 1300000000,
+        "tile_cycles_per_six_live_workers_scenario": [
+          15600,
+          23400
+        ],
+        "aggregate_paired_stages_per_second_scenario": [
+          810666666.6666666,
+          1216000000.0
+        ],
+        "cycles_model": "1 or 1.5 tile issue cycles per emitted instruction line. Full occupancy, steady inner body. Omits outer codelets, barriers and link. Neither point is a calibrated performance bound.",
+        "epoch_budget": {
+          "active_stages_per_tile": 48,
+          "prepare_instruction_lines_no_birth_all_paired": 459,
+          "assumed_serial_prepare_tile_cycles_per_line": 6,
+          "compute_and_prepare_cycles_tile": 127554,
+          "one_billion_break_even_tile_cycles": 151756.80000000002,
+          "two_billion_break_even_tile_cycles": 75878.40000000001,
+          "remaining_tile_cycles_at_one_billion_before_other_work": 24202.800000000017,
+          "scenario_rate_including_prepare_and_residual_cost": [
+            {
+              "assumed_issue_cycles_per_active_line": 1,
+              "assumed_remaining_tile_cycles_per_epoch": 1000,
+              "aggregate_live_ticks_s": 1180490688.7378068
+            },
+            {
+              "assumed_issue_cycles_per_active_line": 1.5,
+              "assumed_remaining_tile_cycles_per_epoch": 10000,
+              "aggregate_live_ticks_s": 758958560.4689078
+            }
+          ],
+          "meaning": "Sensitivity only. Fixed residuals 1000/10000 are assumed costs for launch, exchange, applies, loop and barriers. No latency calibration. No host upload/dump in steady state."
+        }
+      },
+      "same_ipu_elf_in_cpu_and_standalone_codelet_packages": true,
+      "source_state_bytes_per_tile": 2616,
+      "memory_delta_bytes_vs_angle3_exchange": -2816
+    },
+    "K2": {
+      "compile_exit": 0,
+      "popc_exit": 0,
+      "parity_exit": 0,
+      "M": 16,
+      "sha256": {
+        "kernel.gp": "920f010096a238e16eb3981a658b8044af713405da74fda97a5aa9e9edbf5ee4",
+        "kernel.popexe": "d950268b9f87622e8b6aae36f99010b7204a9955afab5374ccd44c6f6bb9740f",
+        "pva/archive.a": "bc018236825d408ace089f66933fb3b22decbc88dc3957b27f8986317f858a00",
+        "kernel.s": "8d2b0adb76e06c97ce2ce305f98c5c0d4c93d8350e39f7e4c076c613690d054a",
+        "functional_gp": "ef2351c561c4ffc39b25d3d00a25b632b5fab3771a8a8df0702214ce6f644655",
+        "profile_pop": "93d1f1cd34e31aee56eeb788e0a66e77214d336c56d06ff9080bd56acf9f4272"
+      },
+      "memory": {
+        "max_total_bytes_including_gaps": 35392,
+        "overflow_bytes": 0,
+        "tiles": 2432,
+        "peak_tile_breakdown": {
+          "tile": 1,
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1728,
+          "vertex_code": 5199,
+          "shared_code": 0,
+          "control_code": 860,
+          "internal_exchange_code": 120,
+          "global_exchange_code": 84,
+          "host_exchange_code": 580,
+          "variable": 3148,
+          "vertex_instance": 64,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 0
+        },
+        "category_maxima": {
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1728,
+          "vertex_code": 5943,
+          "shared_code": 0,
+          "control_code": 992,
+          "internal_exchange_code": 132,
+          "global_exchange_code": 92,
+          "host_exchange_code": 1120,
+          "variable": 3157,
+          "vertex_instance": 114,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 4
+        },
+        "category_note": "PVA category totals include overlap; reported fields are not an additive decomposition of the including-gaps peak. See tiles.csv for every tile."
+      },
+      "static_exchange": [
+        {
+          "id": "17",
+          "type": "global",
+          "name": "switchControlBroadcast5/GlobalPre/GlobalExchange",
+          "peak_estimated_cycles": "0",
+          "sent_bytes_sum": "4",
+          "received_bytes_sum": "4",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "19",
+          "type": "internal",
+          "name": "copy11_switchControlBroadcast5/ExchangePre",
+          "peak_estimated_cycles": "122",
+          "sent_bytes_sum": "8",
+          "received_bytes_sum": "9724",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "35",
+          "type": "global",
+          "name": "switchControlBroadcast4/GlobalPre/GlobalExchange",
+          "peak_estimated_cycles": "0",
+          "sent_bytes_sum": "4",
+          "received_bytes_sum": "4",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "37",
+          "type": "internal",
+          "name": "copy9_switchControlBroadcast4/ExchangePre",
+          "peak_estimated_cycles": "120",
+          "sent_bytes_sum": "8",
+          "received_bytes_sum": "9724",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "44",
+          "type": "internal",
+          "name": "copy6_host-exchange-local-copy-6/ExchangePre",
+          "peak_estimated_cycles": "757",
+          "sent_bytes_sum": "5566848",
+          "received_bytes_sum": "5566848",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "58",
+          "type": "internal",
+          "name": "copy0_Copy_tx64_to_rx64/ExchangePre",
+          "peak_estimated_cycles": "96",
+          "sent_bytes_sum": "19456",
+          "received_bytes_sum": "19456",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        }
+      ],
+      "DIV_SYMS": 0,
+      "tile_elfs": 2432,
+      "unexpected_opcodes_or_helper_symbols": 0,
+      "cpu_model_parity": {
+        "epochs": 8,
+        "words_compared": 12724224,
+        "state_diffs": 0,
+        "sum_abs_energy_drift": 0,
+        "fnv1a64_le": "0x75e038c11e4630c1",
+        "transfers": 2,
+        "skips": 6,
+        "adoptions": 1940,
+        "deaths": 848,
+        "promotions": 0,
+        "reverts": 939,
+        "births": 848,
+        "surviving": 14592,
+        "hits": 1394668,
+        "lures": 1072646,
+        "surprises": 1854768
+      },
+      "derived": {
+        "label": "Derived",
+        "unit": "one live paired worker stage, 32 interpreted codons",
+        "assembly_source": "popc -O3 -target ipu1 -S",
+        "bank_instruction_lines_16_codons": 1168,
+        "active_tick_instruction_lines_by_function": {
+          "_ZN2s510solverTickILb0EEEvPj": 2600
+        },
+        "critical_ipu_active_worker_issue_lines": 2600,
+        "chip_clock_assumption_hz": 1300000000,
+        "tile_cycles_per_six_live_workers_scenario": [
+          15600,
+          23400
+        ],
+        "aggregate_paired_stages_per_second_scenario": [
+          810666666.6666666,
+          1216000000.0
+        ],
+        "cycles_model": "1 or 1.5 tile issue cycles per emitted instruction line. Full occupancy, steady inner body. Omits outer codelets, barriers and link. Neither point is a calibrated performance bound.",
+        "epoch_budget": {
+          "active_stages_per_tile": 768,
+          "prepare_instruction_lines_no_birth_all_paired": 459,
+          "assumed_serial_prepare_tile_cycles_per_line": 6,
+          "compute_and_prepare_cycles_tile": 1999554,
+          "one_billion_break_even_tile_cycles": 2428108.8000000003,
+          "two_billion_break_even_tile_cycles": 1214054.4000000001,
+          "remaining_tile_cycles_at_one_billion_before_other_work": 428554.8000000003,
+          "scenario_rate_including_prepare_and_residual_cost": [
+            {
+              "assumed_issue_cycles_per_active_line": 1,
+              "assumed_remaining_tile_cycles_per_epoch": 1000,
+              "aggregate_live_ticks_s": 1213718200.0585837
+            },
+            {
+              "assumed_issue_cycles_per_active_line": 1.5,
+              "assumed_remaining_tile_cycles_per_epoch": 10000,
+              "aggregate_live_ticks_s": 807229365.8746111
+            }
+          ],
+          "meaning": "Sensitivity only. Fixed residuals 1000/10000 are assumed costs for launch, exchange, applies, loop and barriers. No latency calibration. No host upload/dump in steady state."
+        }
+      },
+      "same_ipu_elf_in_cpu_and_standalone_codelet_packages": true,
+      "source_state_bytes_per_tile": 2616,
+      "memory_delta_bytes_vs_angle3_exchange": -2816
+    },
+    "K3": {
+      "compile_exit": 0,
+      "popc_exit": 0,
+      "parity_exit": 0,
+      "M": 16,
+      "sha256": {
+        "kernel.gp": "79338a3229391fe544a6cd84a98131ba5fc99e91eed94bb9d0881c57bc52aad0",
+        "kernel.popexe": "071abd0a8c1bff43901fa71910b6626bbb7be3eecb56b8ca2afc69d76b859181",
+        "pva/archive.a": "6786dfb08098d07aac9dd0cee256609b60baa9f8009971e6c400451a3a8f205d",
+        "kernel.s": "36d60da3d5d21d4929109fad41c05b5d00024b592dd5de1591252e012dfa190d",
+        "functional_gp": "7210dd2c8ed36e002b8c213ec4336abbdb2e3174672dbc558b64d72c46907542",
+        "profile_pop": "db9eba0c23987d2496eac76086e149f293111b574bbce53a38d8f38086fca2c5"
+      },
+      "memory": {
+        "max_total_bytes_including_gaps": 35392,
+        "overflow_bytes": 0,
+        "tiles": 2432,
+        "peak_tile_breakdown": {
+          "tile": 1,
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1720,
+          "vertex_code": 4628,
+          "shared_code": 0,
+          "control_code": 696,
+          "internal_exchange_code": 68,
+          "global_exchange_code": 124,
+          "host_exchange_code": 580,
+          "variable": 3148,
+          "vertex_instance": 56,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 8
+        },
+        "category_maxima": {
+          "total_including_gaps": 35392,
+          "overflow": 0,
+          "stack": 1720,
+          "vertex_code": 5492,
+          "shared_code": 0,
+          "control_code": 776,
+          "internal_exchange_code": 76,
+          "global_exchange_code": 128,
+          "host_exchange_code": 976,
+          "variable": 3156,
+          "vertex_instance": 68,
+          "vertex_field": 0,
+          "message": 0,
+          "global_message": 12
+        },
+        "category_note": "PVA category totals include overlap; reported fields are not an additive decomposition of the including-gaps peak. See tiles.csv for every tile."
+      },
+      "static_exchange": [
+        {
+          "id": "10",
+          "type": "global",
+          "name": "switchControlBroadcast3/GlobalPre/GlobalExchange",
+          "peak_estimated_cycles": "0",
+          "sent_bytes_sum": "4",
+          "received_bytes_sum": "4",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "12",
+          "type": "internal",
+          "name": "copy2438_switchControlBroadcast3/ExchangePre",
+          "peak_estimated_cycles": "120",
+          "sent_bytes_sum": "8",
+          "received_bytes_sum": "9724",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "19",
+          "type": "internal",
+          "name": "copy4_host-exchange-local-copy-4/ExchangePre",
+          "peak_estimated_cycles": "757",
+          "sent_bytes_sum": "5566848",
+          "received_bytes_sum": "5566848",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        },
+        {
+          "id": "25",
+          "type": "global",
+          "name": "Copy_tx64_to_rx64/GlobalPre/GlobalExchange",
+          "peak_estimated_cycles": "0",
+          "sent_bytes_sum": "19456",
+          "received_bytes_sum": "19456",
+          "peak_exchange_cycles": "-1",
+          "peak_sync_cycles": "-1"
+        }
+      ],
+      "DIV_SYMS": 0,
+      "tile_elfs": 2432,
+      "unexpected_opcodes_or_helper_symbols": 0,
+      "cpu_model_parity": {
+        "epochs": 8,
+        "words_compared": 12724224,
+        "state_diffs": 0,
+        "sum_abs_energy_drift": 0,
+        "fnv1a64_le": "0x80975f70e6a23689",
+        "transfers": 8,
+        "skips": 0,
+        "adoptions": 0,
+        "deaths": 875,
+        "promotions": 15936,
+        "reverts": 0,
+        "births": 874,
+        "surviving": 14591,
+        "hits": 1387899,
+        "lures": 1074274,
+        "surprises": 1854196
+      },
+      "derived": {
+        "label": "Derived",
+        "unit": "one live paired worker stage, 32 interpreted codons",
+        "assembly_source": "popc -O3 -target ipu1 -S",
+        "bank_instruction_lines_16_codons": 1168,
+        "active_tick_instruction_lines_by_function": {
+          "_ZN2s510solverTickILb1EEEvPj": 2642,
+          "_ZN2s510solverTickILb0EEEvPj": 2600
+        },
+        "critical_ipu_active_worker_issue_lines": 2642,
+        "chip_clock_assumption_hz": 1300000000,
+        "tile_cycles_per_six_live_workers_scenario": [
+          15852,
+          23778
+        ],
+        "aggregate_paired_stages_per_second_scenario": [
+          797779460.0050467,
+          1196669190.00757
+        ],
+        "cycles_model": "1 or 1.5 tile issue cycles per emitted instruction line. Full occupancy, steady inner body. Omits outer codelets, barriers and link. Neither point is a calibrated performance bound.",
+        "epoch_budget": {
+          "active_stages_per_tile": 768,
+          "prepare_instruction_lines_no_birth_all_paired": 459,
+          "assumed_serial_prepare_tile_cycles_per_line": 6,
+          "compute_and_prepare_cycles_tile": 2031810,
+          "one_billion_break_even_tile_cycles": 2428108.8000000003,
+          "two_billion_break_even_tile_cycles": 1214054.4000000001,
+          "remaining_tile_cycles_at_one_billion_before_other_work": 396298.8000000003,
+          "scenario_rate_including_prepare_and_residual_cost": [
+            {
+              "assumed_issue_cycles_per_active_line": 1,
+              "assumed_remaining_tile_cycles_per_epoch": 1000,
+              "aggregate_live_ticks_s": 1194459295.2612393
+            },
+            {
+              "assumed_issue_cycles_per_active_line": 1.5,
+              "assumed_remaining_tile_cycles_per_epoch": 10000,
+              "aggregate_live_ticks_s": 794450352.0225838
+            }
+          ],
+          "meaning": "Sensitivity only. Fixed residuals 1000/10000 are assumed costs for launch, exchange, applies, loop and barriers. No latency calibration. No host upload/dump in steady state."
+        }
+      },
+      "same_ipu_elf_in_cpu_and_standalone_codelet_packages": true,
+      "source_state_bytes_per_tile": 2616,
+      "memory_delta_bytes_vs_angle3_exchange": -2816
+    }
+  },
+  "K2_genome_migration_option": {
+    "program_index": 3,
+    "M": 16,
+    "compile_exit": 0,
+    "popc_exit": 0,
+    "parity_exit": 0,
+    "memory": {
+      "max_total_bytes_including_gaps": 35392,
+      "overflow_bytes": 0,
+      "tiles": 2432,
+      "peak_tile_breakdown": {
+        "tile": 1,
+        "total_including_gaps": 35392,
+        "overflow": 0,
+        "stack": 1728,
+        "vertex_code": 6065,
+        "shared_code": 0,
+        "control_code": 1004,
+        "internal_exchange_code": 152,
+        "global_exchange_code": 84,
+        "host_exchange_code": 580,
+        "variable": 3348,
+        "vertex_instance": 80,
+        "vertex_field": 0,
+        "message": 0,
+        "global_message": 0
+      },
+      "category_maxima": {
+        "total_including_gaps": 35392,
+        "overflow": 0,
+        "stack": 1728,
+        "vertex_code": 6809,
+        "shared_code": 0,
+        "control_code": 1156,
+        "internal_exchange_code": 164,
+        "global_exchange_code": 92,
+        "host_exchange_code": 1120,
+        "variable": 3357,
+        "vertex_instance": 130,
+        "vertex_field": 0,
+        "message": 0,
+        "global_message": 4
+      },
+      "category_note": "PVA category totals include overlap; reported fields are not an additive decomposition of the including-gaps peak. See tiles.csv for every tile."
+    },
+    "static_exchange": [
+      {
+        "id": "19",
+        "type": "internal",
+        "name": "copy0_Copy_tx64_to_rx64/ExchangePre",
+        "peak_estimated_cycles": "96",
+        "sent_bytes_sum": "19456",
+        "received_bytes_sum": "19456",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "31",
+        "type": "global",
+        "name": "switchControlBroadcast6/GlobalPre/GlobalExchange",
+        "peak_estimated_cycles": "0",
+        "sent_bytes_sum": "4",
+        "received_bytes_sum": "4",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "33",
+        "type": "internal",
+        "name": "copy12_switchControlBroadcast6/ExchangePre",
+        "peak_estimated_cycles": "122",
+        "sent_bytes_sum": "8",
+        "received_bytes_sum": "9724",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "49",
+        "type": "global",
+        "name": "switchControlBroadcast5/GlobalPre/GlobalExchange",
+        "peak_estimated_cycles": "0",
+        "sent_bytes_sum": "4",
+        "received_bytes_sum": "4",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "51",
+        "type": "internal",
+        "name": "copy10_switchControlBroadcast5/ExchangePre",
+        "peak_estimated_cycles": "120",
+        "sent_bytes_sum": "8",
+        "received_bytes_sum": "9724",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "58",
+        "type": "internal",
+        "name": "copy7_host-exchange-local-copy-7/ExchangePre",
+        "peak_estimated_cycles": "757",
+        "sent_bytes_sum": "5566848",
+        "received_bytes_sum": "5566848",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      },
+      {
+        "id": "86",
+        "type": "internal",
+        "name": "copy1_Copy_migrant_genome_to_migrant_inbox/ExchangePre",
+        "peak_estimated_cycles": "119",
+        "sent_bytes_sum": "243200",
+        "received_bytes_sum": "243200",
+        "peak_exchange_cycles": "-1",
+        "peak_sync_cycles": "-1"
+      }
+    ],
+    "parity": {
+      "epochs": 8,
+      "words_compared": 12724224,
+      "state_diffs": 0,
+      "sum_abs_energy_drift": 0,
+      "fnv1a64_le": "0xd58ebcf476337bb8",
+      "transfers": 2,
+      "skips": 6,
+      "adoptions": 1928,
+      "deaths": 848,
+      "immigrants": 356,
+      "promotions": 0,
+      "reverts": 942,
+      "births": 492,
+      "surviving": 14592,
+      "hits": 1397943,
+      "lures": 1077487,
+      "surprises": 1854760
+    },
+    "sha256": {
+      "kernel.gp": "7077210edf36bbdf520fa11a69f146808a2e9b96b595b76f3dff430bc1cb31c1",
+      "kernel.popexe": "ec29e291c59f7bdbbbbe049c11068036cc9740ec83993af5a1eb1517f4345f6f",
+      "pva/archive.a": "e23dffad23f50167b1b62e60537751f484794a1d891b817b3a44b16ed76841b1",
+      "kernel.s": "442ad9a94a30fd2ecce474baf7914478f6f525773392726770ca2a6dbd8f0c7d"
+    },
+    "DIV_SYMS": 0,
+    "tile_elfs": 2432,
+    "same_ipu_elf_in_both_packages": true,
+    "unexpected_user_opcodes_or_helpers": 0,
+    "record_bytes": 100,
+    "migration_model": "Copies 24 inherited u32 genome/macro words plus a validity word; first eligible vacancy funds 192 ATP from its own reserve."
+  },
+  "published_interpreter_vectors": {
+    "vectors": 256,
+    "register_or_op_count_differences": 0
+  },
+  "frozen_reference_check": {
+    "seal_sha256": "31a8f9cdc1ae31b031d79e3d3752adbd3d66d82d70adaeda22fd2ff6c28535a1",
+    "header_sha256": "79b583c04312e7be9f6e63f006b8323b48b9de718666c47af711349789e4e9b6",
+    "all_seal_entries_verified": true,
+    "all_four_parity_receipts_identical_with_sealed_scalar_primitives": true,
+    "stock_colony_golden_digest_pass": null
+  }
+}

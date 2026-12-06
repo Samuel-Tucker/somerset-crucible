@@ -1,0 +1,9 @@
+{
+  "provenance": "[Measured] binary predicted the audit truth in the injected cell",
+  "manifest_sha256": "146a5a233908694771ecef0a39ea751aecc490057abc44a8f6393053fcecdaef",
+  "raw_sha256": "0cda7aaf5d6cce9e485fc630af18c8b7e2259d56630ca0629c20315e0faeb9f2",
+  "exit_status": 42,
+  "true_fixtures": 0,
+  "injected_audit_correct": 4096,
+  "shuffled_cells": 120
+}

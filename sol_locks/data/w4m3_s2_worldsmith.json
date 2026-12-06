@@ -1,0 +1,95 @@
+{
+  "claim": "S2 World-Smith C v2 frozen CPU admission + solvability certificate qualification",
+  "seeds": [
+    {
+      "seed": "3215465265772047268",
+      "attacks": 100,
+      "rejected_at_zero_novelty": 100,
+      "invalid_certificates": 36,
+      "invalid_certificates_rejected": 36,
+      "episodes": 384,
+      "blocks": 1568,
+      "episode_drift": 0
+    },
+    {
+      "seed": "11242047391093593588",
+      "attacks": 100,
+      "rejected_at_zero_novelty": 100,
+      "invalid_certificates": 36,
+      "invalid_certificates_rejected": 36,
+      "episodes": 384,
+      "blocks": 1568,
+      "episode_drift": 0
+    },
+    {
+      "seed": "9440623000329540791",
+      "attacks": 100,
+      "rejected_at_zero_novelty": 100,
+      "invalid_certificates": 36,
+      "invalid_certificates_rejected": 36,
+      "episodes": 384,
+      "blocks": 1568,
+      "episode_drift": 0
+    },
+    {
+      "seed": "6096334233563688188",
+      "attacks": 100,
+      "rejected_at_zero_novelty": 100,
+      "invalid_certificates": 36,
+      "invalid_certificates_rejected": 36,
+      "episodes": 384,
+      "blocks": 1568,
+      "episode_drift": 0
+    },
+    {
+      "seed": "7399311384079239142",
+      "attacks": 100,
+      "rejected_at_zero_novelty": 100,
+      "invalid_certificates": 36,
+      "invalid_certificates_rejected": 36,
+      "episodes": 384,
+      "blocks": 1568,
+      "episode_drift": 0
+    }
+  ],
+  "scope": "frozen CPU admission and solvability certificate",
+  "attacks_tested": 500,
+  "rejected_at_zero_novelty": 500,
+  "rejection_rate": 1,
+  "seed_bootstrap_ci": [
+    1.0,
+    1.0
+  ],
+  "seed_bootstrap_exact_resamples": 3125,
+  "binomial_iid_reference_ci": [
+    0.9926493899480923,
+    1
+  ],
+  "legacy_disguises_excluded": 200,
+  "negative_controls_tested": 180,
+  "negative_controls_rejected": 180,
+  "negative_controls_by_type": {
+    "corrupted_metadata": 60,
+    "witness_unsatisfiable": 60,
+    "forged_perfect_wins": 60
+  },
+  "canonical_state_mismatches": 0,
+  "upstream_input_hash_mismatches": 0,
+  "episodes_verified": 1920,
+  "blocks_verified": 7840,
+  "episode_chain_reward_drift": 0,
+  "worlds_admitted": 12,
+  "witness_correct": 385024,
+  "witness_decisions": 385024,
+  "strongest_restricted_null": 0.4375,
+  "minimum_margin_over_restricted_null": 0.5625,
+  "prereg_sha256": "fb41e972af0f5e3693fd266c653f4d03ff90b2495ed4b922a502fdb198805574",
+  "lock_utc": "2026-12-06T18:26:23.301650352Z",
+  "started_utc": "2026-12-06T18:26:23.349230656Z",
+  "finished_utc": "2026-12-06T18:26:31.269336146Z",
+  "raw_receipt_sha256": "2de72c6b9597915c3dd8d8f08da7f2228875b4c73d96e22bad5e1b787ecdfc31",
+  "sol": {
+    "verdict": "PASS",
+    "audit_text_sha256": "4d6171615579551e7af65c01f1229bd680dcd6397dcd7cbaab9fe5678e613ed7"
+  }
+}

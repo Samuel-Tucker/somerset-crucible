@@ -1,0 +1,30 @@
+{
+  "scope": "ARM64 clang++ -std=c++17 -O3 -fno-inline -S, named functions, no GC-C2 ISA claim",
+  "all_checked_routines_division_free": true,
+  "functions": {
+    "random_codon": {
+      "symbol": "__ZN4w4a1L12random_codonERjbjRKNS_13ColonyLibraryE",
+      "division_instructions": []
+    },
+    "bounded_index": {
+      "symbol": "__ZN4w4a1L13bounded_indexEjjy",
+      "division_instructions": []
+    },
+    "step_kirby_bottleneck": {
+      "symbol": "__ZN4w4a1L21step_kirby_bottleneckERNS_6ColonyERKNSt3__15arrayINS_9TaskBatchELm16EEEjjb",
+      "division_instructions": []
+    },
+    "step_generation": {
+      "symbol": "__ZN4w4a1L15step_generationERNS_6ColonyERKNSt3__15arrayINS_9TaskBatchELm16EEENS_5ArmIdEjjb",
+      "division_instructions": []
+    },
+    "mutate_genome_arm": {
+      "symbol": "__ZN4w4a1L17mutate_genome_armEPjPKjjbjRKNS_13ColonyLibraryERNS_12RewriteAuditE",
+      "division_instructions": []
+    },
+    "crossover_genomes": {
+      "symbol": "__ZN4w4a1L17crossover_genomesEPjPKjS2_j",
+      "division_instructions": []
+    }
+  }
+}

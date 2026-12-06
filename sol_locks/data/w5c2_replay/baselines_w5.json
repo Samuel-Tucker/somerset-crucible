@@ -1,0 +1,11 @@
+{
+ "wiring_only_zero_operands": {"exact_byte_pct": 0.378418, "whole_map_pct": 0.000000},
+ "identity_y_equals_x": {"exact_byte_pct": 0.366211, "whole_map_pct": 0.000000},
+ "public_permutation_of_x_only": {"exact_byte_pct": 0.378418, "whole_map_pct": 0.000000},
+ "ORACLE_best_constant_per_world_uses_sealed_labels": {"exact_byte_pct": 1.855469, "whole_map_pct": 0.000000},
+ "lookup_nearest_trained_world_true_oracle": {"exact_byte_pct": 0.708008, "whole_map_pct": 0.000000},
+ "ORACLE_best_trained_submask_lookup_uses_sealed_labels": {"exact_byte_pct": 1.611328, "whole_map_pct": 0.000000},
+ "best_linear_ridge_65": {"exact_byte_pct": 0.439453, "whole_map_pct": 0.000000},
+ "best_linear_ridge_mask_interactions_513": {"exact_byte_pct": 0.396729, "whole_map_pct": 0.000000},
+ "ANALYTIC_grammar_identification_from_training_worlds": {"exact_byte_pct": 100.000000, "whole_map_pct": 100.000000}
+}

@@ -1,0 +1,40 @@
+{"id": "sat-01", "arm": "B", "score": 103, "full": 120, "candidate": "1100101101010110011011010110", "queries": 1, "solved": false, "wall_s": 3.5285060000023805, "requests": 1, "service_errors": 0}
+{"id": "sat-01", "arm": "C", "score": 111, "full": 120, "candidate": "0101101001101011010010110101", "queries": 9, "solved": false, "wall_s": 25.860558041997137, "requests": 10, "service_errors": 0}
+{"id": "circuit-01", "arm": "C", "score": 36, "full": 64, "candidate": [22, 23, 24, 25, 26, 27, 21, 21, 21], "queries": 4, "solved": false, "wall_s": 32.71967179200146, "requests": 10, "service_errors": 0}
+{"id": "circuit-01", "arm": "B", "score": 32, "full": 64, "candidate": [4, 12, 26, 27, 25, 11, 19, 20, 18], "queries": 1, "solved": false, "wall_s": 2.412188624999544, "requests": 1, "service_errors": 0}
+{"id": "sat-02", "arm": "C", "score": 112, "full": 120, "candidate": "1111111111111111111111111111", "queries": 7, "solved": false, "wall_s": 24.29656083399459, "requests": 10, "service_errors": 0}
+{"id": "sat-02", "arm": "B", "score": 108, "full": 120, "candidate": "0101001100110110110010111000", "queries": 1, "solved": false, "wall_s": 2.126571791995957, "requests": 1, "service_errors": 0}
+{"id": "circuit-02", "arm": "B", "score": 36, "full": 64, "candidate": [12, 26, 19, 25, 11, 17, 20, 18, 13], "queries": 1, "solved": false, "wall_s": 2.304145417001564, "requests": 1, "service_errors": 0}
+{"id": "circuit-02", "arm": "C", "score": 36, "full": 64, "candidate": [22, 24, 25, 26, 17, 20, 15, 16, 19], "queries": 5, "solved": false, "wall_s": 30.495317625005555, "requests": 10, "service_errors": 0}
+{"id": "sat-03", "arm": "B", "score": null, "full": 120, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.7685734999977285, "requests": 1, "service_errors": 0}
+{"id": "sat-03", "arm": "C", "score": 106, "full": 120, "candidate": "0101000000000010100001010000", "queries": 8, "solved": false, "wall_s": 29.39949895800237, "requests": 10, "service_errors": 0}
+{"id": "circuit-03", "arm": "C", "score": 36, "full": 64, "candidate": [14, 21, 7, 22, 26, 25, 23, 19, 12], "queries": 8, "solved": false, "wall_s": 35.734123750000435, "requests": 10, "service_errors": 0}
+{"id": "circuit-03", "arm": "B", "score": null, "full": 64, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.60644433300331, "requests": 1, "service_errors": 0}
+{"id": "sat-04", "arm": "C", "score": 106, "full": 120, "candidate": "0101010101010101010101010101", "queries": 7, "solved": false, "wall_s": 24.410010542000236, "requests": 10, "service_errors": 0}
+{"id": "sat-04", "arm": "B", "score": 107, "full": 120, "candidate": "1000110110010110110111010111", "queries": 1, "solved": false, "wall_s": 2.1706041249999544, "requests": 1, "service_errors": 0}
+{"id": "circuit-04", "arm": "B", "score": 40, "full": 64, "candidate": [21, 22, 23, 24, 25, 26, 27], "queries": 1, "solved": false, "wall_s": 2.2039172500008135, "requests": 1, "service_errors": 0}
+{"id": "circuit-04", "arm": "C", "score": 40, "full": 64, "candidate": [21, 23, 22, 25, 16, 17, 15, 8, 10], "queries": 9, "solved": false, "wall_s": 25.255091833001643, "requests": 10, "service_errors": 0}
+{"id": "sat-05", "arm": "B", "score": null, "full": 120, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.4656200419995002, "requests": 1, "service_errors": 0}
+{"id": "sat-05", "arm": "C", "score": 106, "full": 120, "candidate": "1010110011011011011010110110", "queries": 8, "solved": false, "wall_s": 23.11798137500591, "requests": 10, "service_errors": 0}
+{"id": "circuit-05", "arm": "C", "score": 40, "full": 64, "candidate": [2, 1, 2, 1, 2, 1, 2, 1, 2], "queries": 7, "solved": false, "wall_s": 26.951838499997393, "requests": 10, "service_errors": 0}
+{"id": "circuit-05", "arm": "B", "score": 34, "full": 64, "candidate": [25, 22, 23, 26, 20, 19, 17, 18, 15], "queries": 1, "solved": false, "wall_s": 2.125027667003451, "requests": 1, "service_errors": 0}
+{"id": "sat-06", "arm": "C", "score": 107, "full": 120, "candidate": "1010100101010110101010101010", "queries": 7, "solved": false, "wall_s": 25.594886250000854, "requests": 10, "service_errors": 0}
+{"id": "sat-06", "arm": "B", "score": null, "full": 120, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.2110943750012666, "requests": 1, "service_errors": 0}
+{"id": "circuit-06", "arm": "B", "score": null, "full": 64, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.5120319169946015, "requests": 1, "service_errors": 0}
+{"id": "circuit-06", "arm": "C", "score": 44, "full": 64, "candidate": [4, 5, 6, 7, 8, 9, 10, 11, 12], "queries": 7, "solved": false, "wall_s": 29.069805082996027, "requests": 10, "service_errors": 0}
+{"id": "sat-07", "arm": "B", "score": 103, "full": 120, "candidate": "1010101010101010101010101010", "queries": 1, "solved": false, "wall_s": 2.2963825830011046, "requests": 1, "service_errors": 0}
+{"id": "sat-07", "arm": "C", "score": 113, "full": 120, "candidate": "1011011011011111111111101110", "queries": 10, "solved": false, "wall_s": 29.970444541999314, "requests": 10, "service_errors": 0}
+{"id": "circuit-07", "arm": "C", "score": 38, "full": 64, "candidate": [1, 2, 3, 8, 9, 10, 15, 16, 17], "queries": 6, "solved": false, "wall_s": 25.874637957997038, "requests": 10, "service_errors": 0}
+{"id": "circuit-07", "arm": "B", "score": null, "full": 64, "candidate": null, "queries": 0, "solved": false, "wall_s": 3.1476079159983783, "requests": 1, "service_errors": 0}
+{"id": "sat-08", "arm": "C", "score": 106, "full": 120, "candidate": "1011100110110101011010110011", "queries": 7, "solved": false, "wall_s": 54.904180000005, "requests": 10, "service_errors": 0}
+{"id": "sat-08", "arm": "B", "score": 97, "full": 120, "candidate": "1101110110111011101101110110", "queries": 1, "solved": false, "wall_s": 4.294141124999442, "requests": 1, "service_errors": 0}
+{"id": "circuit-08", "arm": "B", "score": null, "full": 64, "candidate": null, "queries": 0, "solved": false, "wall_s": 5.104439750000893, "requests": 1, "service_errors": 0}
+{"id": "circuit-08", "arm": "C", "score": 48, "full": 64, "candidate": [0, 1, 2, 3, 4, 5, 6, 7, 8], "queries": 8, "solved": false, "wall_s": 47.79607508399931, "requests": 10, "service_errors": 0}
+{"id": "sat-09", "arm": "B", "score": null, "full": 120, "candidate": null, "queries": 0, "solved": false, "wall_s": 5.702436250001483, "requests": 1, "service_errors": 0}
+{"id": "sat-09", "arm": "C", "score": 106, "full": 120, "candidate": "1100100110100110101101001011", "queries": 6, "solved": false, "wall_s": 47.608020542000304, "requests": 10, "service_errors": 0}
+{"id": "circuit-09", "arm": "C", "score": 38, "full": 64, "candidate": [26, 25, 24, 23, 22, 21, 20, 19, 18], "queries": 7, "solved": false, "wall_s": 79.9992510000011, "requests": 10, "service_errors": 0}
+{"id": "circuit-09", "arm": "B", "score": null, "full": 64, "candidate": null, "queries": 0, "solved": false, "wall_s": 6.017084415994759, "requests": 1, "service_errors": 0}
+{"id": "sat-10", "arm": "C", "score": 107, "full": 120, "candidate": "0110100110101101010011011011", "queries": 9, "solved": false, "wall_s": 49.806725041999016, "requests": 10, "service_errors": 0}
+{"id": "sat-10", "arm": "B", "score": null, "full": 120, "candidate": null, "queries": 0, "solved": false, "wall_s": 4.358612625001115, "requests": 1, "service_errors": 0}
+{"id": "circuit-10", "arm": "B", "score": 32, "full": 64, "candidate": [0, 7, 14, 21, 1, 8, 15, 22, 4], "queries": 1, "solved": false, "wall_s": 4.436827625002479, "requests": 1, "service_errors": 0}
+{"id": "circuit-10", "arm": "C", "score": 52, "full": 64, "candidate": [21, 22, 23, 24, 25, 26, 27, 21, 22], "queries": 7, "solved": false, "wall_s": 50.78448537499935, "requests": 10, "service_errors": 0}

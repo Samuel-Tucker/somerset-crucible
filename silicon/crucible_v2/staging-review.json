@@ -1,0 +1,10 @@
+{
+  "verdict": "PASS",
+  "scope": "inert offline staging only",
+  "manifest_sha256": "36d4e33edc6f0fabe2ab83d3d23ff517a405fa2e79c107fee548b2150315715c",
+  "review_sha256": "42439f8fb4a86eec208df4a08eb79a6248850f709c21dd0d2cceb4e436cd0791",
+  "caveats": [
+    "Real-device correctness, runtime and remote ABI await the approved window.",
+    "Frozen primitives are shared by CPU and device implementations. Phase-ledger maxima carry mid-generation evidence."
+  ]
+}

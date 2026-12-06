@@ -1,0 +1,62 @@
+{
+  "claim": "W5-C2 shortcut-hardened compositional transfer at 100,000 generations: 5/5 registered gates",
+  "seeds": [
+    62501,
+    62502,
+    62503,
+    62504,
+    62505,
+    62506,
+    62507,
+    62508,
+    62509,
+    62510,
+    62511,
+    62512
+  ],
+  "empirical_json_sha256": "aa3395f3e34bf4e8c3771b74bb2a9b08bc7f6d368c954f4150dca2d82cba5c83",
+  "protocol_sha256": "b33006a59df54a976763d08204da4651216b9b6892323ae15591085336124e96",
+  "bank_commit_sha256": "842f8a8bcd1ef52a049d63866e44903a95219fb732fce2410ba0eade6bcd365f",
+  "upstream_file_sha256": {
+    "baselines_w5.json": "2090b2a806b9c96e007b93c9eb1f01a8ccc54757bfa3a07c224ef53cf0c09085",
+    "obs_62501.txt": "f97f8970968f7b62cd4d0afbfbd04b34c00e8da2eb50921248d66a8de5bd4c15",
+    "obs_62502.txt": "29248710746346d80f23d0d3cbb83913ebf64adfdaf5559018c1575d10277bd4",
+    "obs_62503.txt": "04c2db7f3a715acfe8c8910808d799326b6c28dde79b00fe27ecb1d0acec25a1",
+    "obs_62504.txt": "441f682113e04c9285853002724a721520043e8adbb6c4e72ff02c7207a488cf",
+    "obs_62505.txt": "93f2fcec58ca4ce407408b83be2fff568721e6f67eafc1dcf17e6baab9c7a830",
+    "obs_62506.txt": "982cf0e29afc34354c8f8356fbeab26874d7c9eb69e4248750597396aabec583",
+    "obs_62507.txt": "120af0e862bd0286b1dc8763562a0979bbe68342a269e15454301811f10504fc",
+    "obs_62508.txt": "444db6583a793b272f71073b199f460ed02665d5eeaff5c283716f056da6f32b",
+    "obs_62509.txt": "05fc6792682179db7b437fae3140673cb6ba5f6d2ab085b5e97aee08c6a94957",
+    "obs_62510.txt": "6e733e52039b61456c0525d55fe8dd31d541d25d5e797ec5b85be5cf5805847c",
+    "obs_62511.txt": "a98c742c349fe974ba93fecebe429b5f256cec3de5f8a586ddf7a86da12a268a",
+    "obs_62512.txt": "d899c6a6986991a0e67d475feb6c3b41b82d8cb41534bf33bba3513f5ae16c02",
+    "preregistration_w5c2.md": "b33006a59df54a976763d08204da4651216b9b6892323ae15591085336124e96",
+    "train_62501.txt": "cd3f4f1e4fd890f0349920d196f4ca0d1c6395377de454fe0fa01a2bb19f560e",
+    "train_62502.txt": "8e70ffeb0dc8a25f2d0aa7678258f3896000be950653c78c11797fc9f4e30530",
+    "train_62503.txt": "7d8c9b85782c9c92da3cf9cf8ad68233a81fc1850d2cd3ecd3e0665ccaf22d69",
+    "train_62504.txt": "07c515de48e3363306f5ca21b3810037812769f28452fd0c4dacc2286c6010a1",
+    "train_62505.txt": "df650190c0e2d54272e763f602810dd4442fb2b09c4afd53bfcadddffae96bcc",
+    "train_62506.txt": "5605feab9946e3a2833b14c66144dd22057716add644caaa3f36b9c3c30b8c89",
+    "train_62507.txt": "574cc91815ee780994d81a78a7ef4e4d0301325b24de243c840cf5230ff9f25b",
+    "train_62508.txt": "bd780207693b4c092b668d0f4b1fd63e0dbd0719a9552403050b4dd80fb6d609",
+    "train_62509.txt": "aa76a163ec308c0c8a478fe3a68702421f351f1d3b3ba46494a0a035b2990a57",
+    "train_62510.txt": "4ea4f877dce60850acd9c9f30c054bde36f1ea57609eee967980f72ed3d02f38",
+    "train_62511.txt": "faa613abcd25abeb2d7c86dda6676b25e63f903e7f6ea9a916687b25e0b52cc8",
+    "train_62512.txt": "979bd159a0eae8e9aee3acb4a4f605b4e68007f3a796602380581c53d768c886"
+  },
+  "evidence_archive_sha256": "c89ebc26cab449a01c67393eb097f1847e318379e68d34cc393652218fe2006f",
+  "sol": {
+    "auditor": "Codex gpt-6.2-sol, effort high, read-only sandbox",
+    "verdict": "PASS",
+    "audit_text_sha256": "b438e7d8fa03cbf498f65cf0ec0bbd0b143c24fcf11ae556a49afb1cc074ea65",
+    "first_line": "Verdict: PASS"
+  },
+  "registered_thresholds": {
+    "G1": "pooled final full L_eff mean > 8 and top-8 mean > 16; paired lower95 of advantage vs static and vs neutral > 0",
+    "G2": "every adjacent epoch step (1k->10k, 10k->50k, 50k->100k): fitted and direct Elo lower95 > 0",
+    "G3": "full - neutral excess lower95 > 0 in both 51k-75k and 76k-100k windows",
+    "G4": "100k full vs 1k, random, final static: gain >= 15 pp and lower95 > 0 for byte and whole map; pooled whole map >= 50%; every naive baseline < 5% exact byte; shuffle null passes",
+    "G5": "max ATP drift exactly 0; every shuffled cell < 1%; independent Sol audit PASS"
+  }
+}

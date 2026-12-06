@@ -1,0 +1,13 @@
+# Failure map
+
+| Experiment | Outcome | Boundary |
+|---|---|---|
+| W4-D1 landscape map | [Measured] At 20,000 landscape queries, the best Thronglet arm solved 4/5 block-deceptive trap fixtures versus 0/5 for the best rival. Smooth Royal Road reversed the result, 0/5 versus 3/5. | Five paired seeds per landscape. Charging every lifetime trial as an oracle query also removed the apparent advantage on the Baldwin sensitivity run. |
+| S9 imitation | [Measured] Zero exact solves in both arenas for all five primary arms, plus the raw-colony diagnostic. Colony-to-neural held-out agreement trailed the best control by 1.09 pp and 0.77 pp. Both paired intervals crossed zero. | The registered comparison killed this pipeline at the tested budgets. Even supplying the expert bank failed to rescue it. |
+| S4 and W4-M2 transfer | [Measured] S4 reported 0.415% exact unseen accuracy against about 0.39% chance. W4-M2 later scored 83.337% exact whole-map transfer but passed only 3/5 gates. | The early Elo interval in W4-M2 crossed zero and the independent audit failed the gate defined to require it. W5-C2 used a new sealed bank. |
+| Goldilocks first two locks | First lock failed when the inherited query cap stopped a timed arm early. Second lock failed after the audit found 16 timed PPO cells whose last fit produced no subsequent proposal. | The third lock corrected the timer and fit handling and used fresh cohorts. |
+| Stitch first lock | The initial lock failed its semantic and diagnostic-budget checks. | The second lock checked six compaction paths and retained matching ROM and cell digests. See the [audit summary](receipts/AUDIT_SUMMARY.md#thronglet-stitch). |
+| SAT and reversible circuits | [Measured] Goldilocks scored 10/10 SAT and 6/10 circuits. A flat hill-climber tied SAT and solved 7/10 circuits. Qwen 4 one-shot and feedback arms each scored 0/20 under the original parser. | The native arms had the same 65,536-query ceiling. The Qwen arms used one or ten requests per fixture. Exploratory recovery of candidates from rejected replies found some exact solutions, so the zero is specific to the registered parser and this run. |
+| Toy substitution–permutation network | [Measured] Round four put all 256 bit pairs in the 45–55% flip band. The mean flip fraction was 49.24%, with a 46.11–51.35% range. | An exhaustive diffusion diagnostic on one public 16-bit permutation. It establishes only the reported diffusion criterion. |
+
+The [landscape receipt](experiments/landscapes/result.json), [S9 receipt](experiments/imitation/result.json) and [sidetrack rows](experiments/sidetrack/) retain the relevant measured outcomes.

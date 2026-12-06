@@ -1,0 +1,241 @@
+{
+  "status": "PHYSICAL_PARITY_PASS_TEMPERATURE_UNAVAILABLE",
+  "performance": {
+    "case": "default_500",
+    "generations": 500,
+    "organism_slots": 14592,
+    "c2_execute_wall_s": 0.644066,
+    "total_slot_generations": 7296000,
+    "organism_generations_per_s": 11328031.59924604,
+    "live_pair_stages": 69709312,
+    "live_pair_stages_per_s": 108233181.07150508,
+    "organism_ticks": 139418624,
+    "organism_ticks_per_s": 216466362.14301017,
+    "tick_definition": "One living participant executing its sender or receiver bank during one live-play pair stage. Counts come from the sealed CPU reference whose saved checkpoints matched the GC-C2 byte for byte.",
+    "timing_scope": "Host steady-clock around evolution program calls. Excludes attach, engine load, initialisation, readback, and offline verification.",
+    "cpu_reference": "src/frozen/golden_digests.txt, default 500-generation reference. CPU evolve wall includes checkpoint digests and ledger checks.",
+    "cpu_reference_evolve_wall_s": 14.176,
+    "speedup_vs_cpu_reference": 22.010166659938577,
+    "scope": "Ratio of recorded same-case evolution times. No end-to-end speedup measured."
+  },
+  "cases": [
+    {
+      "name": "canonical_1",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "ad39620828b059b9",
+      "actual_fnv1a64": "ad39620828b059b9",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "default_10",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "37d0b48461680042",
+      "actual_fnv1a64": "37d0b48461680042",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "default_100",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "1810c5540dd1d668",
+      "actual_fnv1a64": "1810c5540dd1d668",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "default_250",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "a9022a66bf14fd80",
+      "actual_fnv1a64": "a9022a66bf14fd80",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "default_500",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "52a90d37c623f250",
+      "actual_fnv1a64": "52a90d37c623f250",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "meme2_1",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "9a408fafa3d759e1",
+      "actual_fnv1a64": "9a408fafa3d759e1",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "meme2_10",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "589ad36a045edb54",
+      "actual_fnv1a64": "589ad36a045edb54",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "meme2_100",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "0bf0a8943b8f3ae8",
+      "actual_fnv1a64": "0bf0a8943b8f3ae8",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "canonical_20",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "d00d7b2a3e614367",
+      "actual_fnv1a64": "d00d7b2a3e614367",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "muted_8",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "fbf53a2fd5ebaec9",
+      "actual_fnv1a64": "fbf53a2fd5ebaec9",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "k8_regime",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "7d611d97e778e9eb",
+      "actual_fnv1a64": "7d611d97e778e9eb",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "depth_transition",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "e640386d349ab9e5",
+      "actual_fnv1a64": "e640386d349ab9e5",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "frozen_control",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "bc9ffb85bd256486",
+      "actual_fnv1a64": "bc9ffb85bd256486",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "rq_isolated",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "f6149b92f5f0ff9c",
+      "actual_fnv1a64": "f6149b92f5f0ff9c",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "rq_gateway",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "f6149b92f5f0ff9c",
+      "actual_fnv1a64": "f6149b92f5f0ff9c",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "intact_partner",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "570f9e98eb2986e8",
+      "actual_fnv1a64": "570f9e98eb2986e8",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "swapped_partner",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "e0664a3bae66f7e9",
+      "actual_fnv1a64": "e0664a3bae66f7e9",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "open_gateway_control",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "f7dcfbf68679ac9c",
+      "actual_fnv1a64": "f7dcfbf68679ac9c",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    },
+    {
+      "name": "open_gateway_migrate",
+      "state_words": 408576,
+      "state_diffs": 0,
+      "reference_fnv1a64": "674001119e199c28",
+      "actual_fnv1a64": "674001119e199c28",
+      "energy": 18969600,
+      "end_energy_drift": 0,
+      "peak_phase_ledger_drift": 0
+    }
+  ],
+  "parity_summary": {
+    "state_words": 7762944,
+    "state_diffs": 0,
+    "max_energy_drift": 0,
+    "all_digests_match": true,
+    "pass": true
+  },
+  "case_execution_seconds": {
+    "canonical_1": 0.00139052,
+    "default_10": 0.0129285,
+    "default_100": 0.128645,
+    "default_250": 0.321475,
+    "default_500": 0.644066,
+    "meme2_1": 0.00129734,
+    "meme2_10": 0.0130074,
+    "meme2_100": 0.128909,
+    "canonical_20": 0.0258553,
+    "muted_8": 0.0104348,
+    "k8_regime": 0.0118212,
+    "depth_transition": 0.00744291,
+    "frozen_control": 0.00773926,
+    "rq_isolated": 0.0831125,
+    "rq_gateway": 0.0832139,
+    "intact_partner": 0.0103924,
+    "swapped_partner": 0.0107755,
+    "open_gateway_control": 0.0828077,
+    "open_gateway_migrate": 0.0827196
+  }
+}

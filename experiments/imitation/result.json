@@ -1,0 +1,624 @@
+{
+  "verdict": "KILL",
+  "reasons": [
+    "M1 (exact solve rate) = 0.000 for every arm in both arenas: at the Amendment-2 budget (P1 E1=240k, E2=80k; P2 E1=100k, E2=60k) no arm solved any instance, including the TRAIN instances in Phase 1 - the budget is 10-40x below the pilot requirement (1-3 Mev).",
+    "M0 (held-out verified bit agreement) shows NO advantage for A: P1 A-max(control) = -0.0109 (95%CI -0.0344..+0.0141, control=B1); P2 = -0.0077 (95%CI -0.0201..+0.0006, control=C).",
+    "A is indistinguishable from a random-archive prior (C) and from a perfect expert bank (B3): P1 A-C -0.0031, A-B3 -0.0047; P2 A-C -0.0077, A-B3 -0.0037 => the distilled colony motif bank carries no information that a random archive or a human-given expert bank does not.",
+    "The one direction in which A does lead is against the flat-ES control: P1 +0.0141 (CI -0.0031..+0.0328), P2 +0.0252 (CI +0.0065..+0.0414, excludes 0). Islands+ATP+Meme64 beat a single population at equal evaluations, but the effect is small and does not survive against a per-evaluation-efficient neural policy.",
+    "Mechanism: with 14,592 organisms the colony affords only 5-6 generations at E1=240k (flat ES: 4); starvation fired on only ~2% of organism-ticks (mean ATP cost 3-4 vs T=10); islands did not speciate (champion Hamming distance 0.000); Meme64 acceptance was 6-18% of offers."
+  ],
+  "metrics": {
+    "M0_heldout_verified_agreement": {
+      "P1": {
+        "arms": {
+          "A": {
+            "mean": 0.85390625,
+            "ci95": [
+              0.83125,
+              0.875
+            ],
+            "n": 20
+          },
+          "A_raw": {
+            "mean": 0.82109375,
+            "ci95": [
+              0.78984375,
+              0.84921875
+            ],
+            "n": 20
+          },
+          "B1": {
+            "mean": 0.86484375,
+            "ci95": [
+              0.840625,
+              0.88828125
+            ],
+            "n": 20
+          },
+          "B2": {
+            "mean": 0.83984375,
+            "ci95": [
+              0.81484375,
+              0.86171875
+            ],
+            "n": 20
+          },
+          "B3": {
+            "mean": 0.85859375,
+            "ci95": [
+              0.82890625,
+              0.884375
+            ],
+            "n": 20
+          },
+          "C": {
+            "mean": 0.85703125,
+            "ci95": [
+              0.82890625,
+              0.8828125
+            ],
+            "n": 20
+          }
+        },
+        "A_minus_best_control": {
+          "control": "B1",
+          "mean": -0.0109375,
+          "ci": [
+            -0.03441406249999997,
+            0.0140625
+          ],
+          "n": 20,
+          "per_pair": [
+            -0.0625,
+            -0.125,
+            -0.0625,
+            0.0,
+            0.09375,
+            0.0,
+            -0.0625,
+            -0.03125,
+            0.0,
+            -0.0625,
+            -0.03125,
+            0.0,
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0625,
+            0.0,
+            -0.0625,
+            0.0
+          ]
+        },
+        "ablation_Araw": {
+          "control": "B1",
+          "mean": -0.04375,
+          "ci": [
+            -0.0765625,
+            -0.0140625
+          ],
+          "n": 20
+        },
+        "per_family": {
+          "A": {
+            "n4": [
+              0.875,
+              10
+            ],
+            "n5": [
+              0.8328125,
+              10
+            ]
+          },
+          "A_raw": {
+            "n4": [
+              0.853125,
+              10
+            ],
+            "n5": [
+              0.7890625,
+              10
+            ]
+          },
+          "B1": {
+            "n4": [
+              0.871875,
+              10
+            ],
+            "n5": [
+              0.8578125,
+              10
+            ]
+          },
+          "B2": {
+            "n4": [
+              0.871875,
+              10
+            ],
+            "n5": [
+              0.8078125,
+              10
+            ]
+          },
+          "B3": {
+            "n4": [
+              0.8875,
+              10
+            ],
+            "n5": [
+              0.8296875,
+              10
+            ]
+          },
+          "C": {
+            "n4": [
+              0.890625,
+              10
+            ],
+            "n5": [
+              0.8234375,
+              10
+            ]
+          }
+        }
+      },
+      "P2": {
+        "arms": {
+          "A": {
+            "mean": 0.9582595486111112,
+            "ci95": [
+              0.9465124782986113,
+              0.966200412326389
+            ],
+            "n": 10
+          },
+          "A_raw": {
+            "mean": 0.9111284722222223,
+            "ci95": [
+              0.8951793077256944,
+              0.9267990993923613
+            ],
+            "n": 10
+          },
+          "B1": {
+            "mean": 0.9625347222222222,
+            "ci95": [
+              0.9588236762152779,
+              0.9658268229166665
+            ],
+            "n": 10
+          },
+          "B2": {
+            "mean": 0.9330729166666666,
+            "ci95": [
+              0.9214019097222221,
+              0.9441363932291668
+            ],
+            "n": 10
+          },
+          "B3": {
+            "mean": 0.9619466145833334,
+            "ci95": [
+              0.9505422092013889,
+              0.9693511284722222
+            ],
+            "n": 10
+          },
+          "C": {
+            "mean": 0.9659526909722222,
+            "ci95": [
+              0.9636176215277779,
+              0.9686438259548613
+            ],
+            "n": 10
+          }
+        },
+        "A_minus_best_control": {
+          "control": "C",
+          "mean": -0.007693142361111116,
+          "ci": [
+            -0.020126193576388885,
+            0.000597059461805538
+          ],
+          "n": 10,
+          "per_pair": [
+            0.0017361111111110494,
+            0.0001953125000000444,
+            -0.00694444444444442,
+            -0.056640625,
+            0.0008680555555555802,
+            -0.012890625000000044,
+            0.00998263888888884,
+            -0.0029296875,
+            -0.00347222222222221,
+            -0.0068359375
+          ]
+        },
+        "ablation_Araw": {
+          "control": "C",
+          "mean": -0.05482421875000002,
+          "ci": [
+            -0.07060118272569449,
+            -0.0389538302951389
+          ],
+          "n": 10
+        },
+        "per_family": {
+          "A": {
+            "N9": [
+              0.9667534722222222,
+              5
+            ],
+            "N10": [
+              0.9497656250000001,
+              5
+            ]
+          },
+          "A_raw": {
+            "N9": [
+              0.9272569444444445,
+              5
+            ],
+            "N10": [
+              0.8949999999999999,
+              5
+            ]
+          },
+          "B1": {
+            "N9": [
+              0.9639756944444444,
+              5
+            ],
+            "N10": [
+              0.9610937499999999,
+              5
+            ]
+          },
+          "B2": {
+            "N9": [
+              0.9395833333333334,
+              5
+            ],
+            "N10": [
+              0.9265625,
+              5
+            ]
+          },
+          "B3": {
+            "N9": [
+              0.9697916666666666,
+              5
+            ],
+            "N10": [
+              0.9541015625,
+              5
+            ]
+          },
+          "C": {
+            "N9": [
+              0.9663194444444445,
+              5
+            ],
+            "N10": [
+              0.9655859375,
+              5
+            ]
+          }
+        }
+      }
+    },
+    "M1_heldout_solve_rate": {
+      "P1": {
+        "arms": {
+          "A": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          },
+          "A_raw": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          },
+          "B1": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          },
+          "B2": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          },
+          "B3": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          },
+          "C": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 20
+          }
+        },
+        "A_minus_best_control": {
+          "control": "B1",
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 20,
+          "per_pair": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "P2": {
+        "arms": {
+          "A": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          },
+          "A_raw": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          },
+          "B1": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          },
+          "B2": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          },
+          "B3": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          },
+          "C": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "solved": 0,
+            "pairs": 10
+          }
+        },
+        "A_minus_best_control": {
+          "control": "C",
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "n": 10,
+          "per_pair": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "gates": {
+    "G1_verifier_independence": {
+      "status": "PASS",
+      "detail": "independent Python verifier recomputed all 7 seeds' target specs from their reference circuits (0 mismatches); zero arms claimed a solve, so there were no solve claims to falsify"
+    },
+    "G2_label_shuffle": {
+      "status": "PASS (no signal above chance on shuffled targets)",
+      "detail": {
+        "p1_shuffled": {
+          "A": {
+            "agreement": 0.78125,
+            "solved": 0,
+            "n": 4
+          },
+          "B1": {
+            "agreement": 0.78125,
+            "solved": 0,
+            "n": 4
+          }
+        },
+        "p2_shuffled_spec": {
+          "A_raw": {
+            "agreement": 0.7769712094907408,
+            "n": 2,
+            "exact_under_shuffle": 0
+          },
+          "B3": {
+            "agreement": 0.8145797164351851,
+            "n": 2,
+            "exact_under_shuffle": 0
+          },
+          "C": {
+            "agreement": 0.8135054976851852,
+            "n": 2,
+            "exact_under_shuffle": 0
+          },
+          "A": {
+            "agreement": 0.812181712962963,
+            "n": 2,
+            "exact_under_shuffle": 0
+          },
+          "B2": {
+            "agreement": 0.7964879918981482,
+            "n": 2,
+            "exact_under_shuffle": 0
+          },
+          "B1": {
+            "agreement": 0.8147569444444445,
+            "n": 2,
+            "exact_under_shuffle": 0
+          }
+        },
+        "null_p1": {
+          "P1-S1-HO-1": 0.875,
+          "P1-S1-HO-2": 0.875,
+          "P1-S1-HO-3": 0.8125,
+          "P1-S1-HO-4": 0.8125
+        },
+        "null_p1_mean": 0.84375,
+        "null_p2": {
+          "P2-S1-TR-1": 0.74666015625,
+          "P2-S1-HO-1": 0.7618402777777777
+        },
+        "null_p2_mean": 0.754250217013889,
+        "p2_true_spec_agreement": {
+          "A": 0.9582595486111112,
+          "A_raw": 0.9111284722222223,
+          "B1": 0.9625347222222222,
+          "B2": 0.9330729166666666,
+          "B3": 0.9619466145833334,
+          "C": 0.9659526909722222
+        },
+        "verdict": "PASS (no signal above chance on shuffled targets)"
+      }
+    },
+    "G3_holdout_purity": {
+      "status": "PASS",
+      "detail": "held-out targets generated by blake2b-committed seed before Phase 1; Phase-1 CLI receives only the TRAIN target file; artifacts hashed before Phase 2"
+    },
+    "G4_expert_bank_attribution": {
+      "status": "PASS (no colony advantage to attribute)",
+      "detail": "B3 (expert bank) is level with C (random archive) and A"
+    },
+    "G5_budget_audit": {
+      "status": "PASS with disclosed overshoot",
+      "detail": {
+        "P1": {
+          "A": {
+            "evals_per_arm": 569344,
+            "cfg_total": 1400000
+          },
+          "A_raw": {
+            "evals_per_arm": 123055,
+            "cfg_total": 1400000
+          },
+          "B1": {
+            "evals_per_arm": 569344,
+            "cfg_total": 1400000
+          },
+          "B2": {
+            "evals_per_arm": 145920,
+            "cfg_total": 1400000
+          },
+          "B3": {
+            "evals_per_arm": 569344,
+            "cfg_total": 1400000
+          },
+          "C": {
+            "evals_per_arm": 569344,
+            "cfg_total": 1400000
+          }
+        },
+        "P2": {
+          "A": {
+            "evals_per_arm": 221184,
+            "cfg_total": 550000
+          },
+          "A_raw": {
+            "evals_per_arm": 117802,
+            "cfg_total": 550000
+          },
+          "B1": {
+            "evals_per_arm": 221184,
+            "cfg_total": 550000
+          },
+          "B2": {
+            "evals_per_arm": 72960,
+            "cfg_total": 550000
+          },
+          "B3": {
+            "evals_per_arm": 221184,
+            "cfg_total": 550000
+          },
+          "C": {
+            "evals_per_arm": 221184,
+            "cfg_total": 550000
+          }
+        }
+      },
+      "note": "C++ arms check the budget at generation boundaries and overshoot by <=1 generation (Phase-1 +18..+22%, A_raw +43%, B2 +82% at these budgets); neural arms match E2 exactly. The overshoot favours the GA arms, so it does not rescue the KILL."
+    }
+  }
+}

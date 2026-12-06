@@ -1,0 +1,10 @@
+gen 1 digest 0xad39620828b059b9 alive 14589 stage_exact 0.0635 ledger 18969600 drift 0
+gen 10 digest 0x37d0b48461680042 alive 9427 stage_exact 0.0641 ledger 18969600 drift 0
+gen 100 digest 0x1810c5540dd1d668 alive 5961 stage_exact 0.0643 ledger 18969600 drift 0
+gen 250 digest 0xa9022a66bf14fd80 alive 6662 stage_exact 0.0656 ledger 18969600 drift 0
+gen 500 digest 0x52a90d37c623f250 alive 7188 stage_exact 0.0650 ledger 18969600 drift 0
+wall_s 14.176 gens 500 tiles 2432 organisms 14592
+meme2 gen 1 digest 0x9a408fafa3d759e1 alive 14589 stage_exact 0.0635 ledger 18969600 drift 0
+meme2 gen 10 digest 0x589ad36a045edb54 alive 9356 stage_exact 0.0637 ledger 18969600 drift 0
+meme2 gen 100 digest 0x0bf0a8943b8f3ae8 alive 7085 stage_exact 0.0640 ledger 18969600 drift 0
+meme2 wall_s 3.616 gens 100 tiles 2432 organisms 14592

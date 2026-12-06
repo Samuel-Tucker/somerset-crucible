@@ -1,0 +1,39 @@
+{
+  "organisms": 14592,
+  "generations": 1200,
+  "ticks_per_run": 560332800,
+  "runs": [
+    {
+      "job": "thronglet-rung1-baseline",
+      "full_state_parity_words": 284544,
+      "state_differences": 0,
+      "fnv1a": "0x73d62b2269240874",
+      "evolve_wall_s": 0.251004978,
+      "organism_ticks_per_s": 2232357320.02
+    },
+    {
+      "job": "thronglet-rung1-dualbank",
+      "full_state_parity_words": 284544,
+      "state_differences": 0,
+      "fnv1a": "0x861a8859b89a3e97",
+      "evolve_wall_s": 0.249310353,
+      "organism_ticks_per_s": 2247531212.63
+    },
+    {
+      "job": "thronglet-rung1-exchange",
+      "full_state_parity_words": 284544,
+      "state_differences": 0,
+      "fnv1a": "0x861a8859b89a3e97",
+      "evolve_wall_s": 0.313550333,
+      "organism_ticks_per_s": 1787058539.02
+    },
+    {
+      "job": "thronglet-rung1-pivot",
+      "full_state_parity_words": 284544,
+      "state_differences": 0,
+      "fnv1a": "0x80331a176c843c14",
+      "evolve_wall_s": 0.249431891,
+      "organism_ticks_per_s": 2246436082.22
+    }
+  ]
+}

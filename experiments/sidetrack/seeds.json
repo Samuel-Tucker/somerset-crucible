@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sat-01",
+    "task": "sat",
+    "generator_seed": 18049425315212934803,
+    "search_seed": 18226032601802302749
+  },
+  {
+    "id": "sat-02",
+    "task": "sat",
+    "generator_seed": 11636085494902748289,
+    "search_seed": 16084339326747677949
+  },
+  {
+    "id": "sat-03",
+    "task": "sat",
+    "generator_seed": 13393197552211986489,
+    "search_seed": 15049026845838844801
+  },
+  {
+    "id": "sat-04",
+    "task": "sat",
+    "generator_seed": 13804208207240062292,
+    "search_seed": 5332981782086500962
+  },
+  {
+    "id": "sat-05",
+    "task": "sat",
+    "generator_seed": 11075267271150449697,
+    "search_seed": 9456249616642234249
+  },
+  {
+    "id": "sat-06",
+    "task": "sat",
+    "generator_seed": 2712289420992486577,
+    "search_seed": 13214393152709499629
+  },
+  {
+    "id": "sat-07",
+    "task": "sat",
+    "generator_seed": 4877496566695268995,
+    "search_seed": 13430470320003602991
+  },
+  {
+    "id": "sat-08",
+    "task": "sat",
+    "generator_seed": 17754383687843196955,
+    "search_seed": 6167320552545007035
+  },
+  {
+    "id": "sat-09",
+    "task": "sat",
+    "generator_seed": 6906329953114119792,
+    "search_seed": 7166054700672348789
+  },
+  {
+    "id": "sat-10",
+    "task": "sat",
+    "generator_seed": 13956153913237194221,
+    "search_seed": 16930967278109537166
+  },
+  {
+    "id": "circuit-01",
+    "task": "circuit",
+    "generator_seed": 1827041355005363718,
+    "search_seed": 17413156322599417611
+  },
+  {
+    "id": "circuit-02",
+    "task": "circuit",
+    "generator_seed": 7294002295451315864,
+    "search_seed": 1393972605170682951
+  },
+  {
+    "id": "circuit-03",
+    "task": "circuit",
+    "generator_seed": 14157220424825617108,
+    "search_seed": 15497804488169155698
+  },
+  {
+    "id": "circuit-04",
+    "task": "circuit",
+    "generator_seed": 7716624491237814092,
+    "search_seed": 18088464766558150356
+  },
+  {
+    "id": "circuit-05",
+    "task": "circuit",
+    "generator_seed": 4782078662928318458,
+    "search_seed": 14725059375068493601
+  },
+  {
+    "id": "circuit-06",
+    "task": "circuit",
+    "generator_seed": 7973692098295597610,
+    "search_seed": 8951939569620551191
+  },
+  {
+    "id": "circuit-07",
+    "task": "circuit",
+    "generator_seed": 9970758327720895144,
+    "search_seed": 788926925198706481
+  },
+  {
+    "id": "circuit-08",
+    "task": "circuit",
+    "generator_seed": 4177194577476624565,
+    "search_seed": 866234235178190464
+  },
+  {
+    "id": "circuit-09",
+    "task": "circuit",
+    "generator_seed": 11605262185932025750,
+    "search_seed": 3174629422469116513
+  },
+  {
+    "id": "circuit-10",
+    "task": "circuit",
+    "generator_seed": 562654683549766415,
+    "search_seed": 2949611227851662314
+  }
+]
